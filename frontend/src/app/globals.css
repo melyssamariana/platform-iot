@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+/* Cor padrão preta para todos os textos */
+/* Cor padrão preta para textos, mas títulos principais podem ser brancos */
+h5, h6, p, span, label, .MuiTypography-root {
+  color: #222831 !important;
+}
+h1, h2, h3, h4, .MuiTypography-h1, .MuiTypography-h2, .MuiTypography-h3, .MuiTypography-h4 {
+  color: #fff !important;
+}
+
+:root {
+  --background: #dddddd;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
